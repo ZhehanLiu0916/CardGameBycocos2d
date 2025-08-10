@@ -34,6 +34,9 @@ public:
 
     virtual bool init();
     
+    // 添加开始游戏的回调函数
+    void startGame(cocos2d::Ref* sender);
+    
     // a selector callback
     void menuCloseCallback(cocos2d::Ref* pSender);
     

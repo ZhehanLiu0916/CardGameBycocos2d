@@ -1,4 +1,4 @@
-/****************************************************************************
+﻿/****************************************************************************
  Copyright (c) 2017-2018 Xiamen Yaji Software Co., Ltd.
  
  http://www.cocos2d-x.org
@@ -24,6 +24,9 @@
 
 #include "AppDelegate.h"
 #include "HelloWorldScene.h"
+#include "views/GameView.h"
+#include "controllers/GameController.h"
+#include "configs/LevelConfigLoader.h"
 
 // #define USE_AUDIO_ENGINE 1
 // #define USE_SIMPLE_AUDIO_ENGINE 1
